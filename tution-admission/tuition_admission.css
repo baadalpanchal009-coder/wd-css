@@ -1,0 +1,133 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F5F7FA;
+    font-family: 'Roboto', sans-serif;
+    color: #333333;
+}
+
+/* Header Gradient */
+.hero {
+    background: linear-gradient(135deg, #1565C0, #6A1B9A);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Main Heading */
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 36px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    word-spacing: 4px;
+}
+
+/* Subject Section */
+.subjects {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+/* Subject Blocks */
+.subject {
+    width: 250px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* HEX Color */
+.maths {
+    background-color: #FFEBCD;
+}
+
+/* RGB Color */
+.science {
+    background-color: rgb(204, 229, 255);
+}
+
+/* Color Name */
+.english {
+    background-color: lightgreen;
+}
+
+/* Headings */
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: #263238;
+}
+
+/* Paragraphs */
+p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+/* Fee Strip */
+.fees {
+    background: radial-gradient(circle, #FFF3CD, #FFB74D);
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.fees h2 {
+    color: #4E342E;
+}
+
+.fees p {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: white;
+}
+
+/* All Headings */
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .subjects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .subject {
+        width: 80%;
+    }
+}
