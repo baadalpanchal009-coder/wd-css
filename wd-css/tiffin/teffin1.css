@@ -1,0 +1,54 @@
+
+/* Body Styling */
+body {
+    background-color: lightyellow;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* Heading Styling */
+h1 {
+    color: darkgreen;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 5px;
+}
+
+/* Grouping Selector */
+h2, h3 {
+    color: brown;
+}
+
+/* Paragraph Styling */
+p {
+    color: #333333;
+}
+
+/* Class Selector */
+.plan-price {
+    font-weight: bold;
+    color: green;
+    font-size: 18px;
+}
+
+/* ID Selector */
+#order-note {
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    background-color: lightgray;
+}
