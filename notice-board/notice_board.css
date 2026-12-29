@@ -1,0 +1,103 @@
+
+/* Body Inheritance */
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #154360;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main Container */
+
+.container {
+    width: 85%;
+    margin: 25px auto;
+    background-color: white;
+    padding: 25px;
+}
+
+/* Notice Blocks */
+
+.notice {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #fafafa;
+}
+
+/* Task 1: Paragraph Specificity */
+
+.notice p {
+    color: #1a5276;
+}
+
+#urgent p {
+    color: #b00020;
+}
+
+p {
+    color: #555555;
+}
+
+/* Links Inherit Paragraph Colour */
+
+.notice p a {
+    color: inherit;
+}
+
+/* Notice Headings */
+
+.notice h3 {
+    color: #1a5276;
+}
+
+/* Task 3: Pinned Heading Specificity */
+
+.notice.pinned h3 {
+    color: #b8860b;
+}
+
+/* Notice Date */
+
+.date {
+    color: #777777;
+    font-size: 14px;
+}
+
+/* Task 4: Specificity Test */
+
+p {
+    color: red;
+}
+
+.note {
+    background-color: #ffe0b2;
+}
+
+#specificity-test {
+    color: #4a148c;
+}
+
+/* Footer */
+
+footer {
+    background-color: #154360;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    color: #555555;
+}
