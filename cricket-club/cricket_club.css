@@ -1,0 +1,185 @@
+
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+h2 {
+    text-align: center;
+    color: #123456;
+    margin: 25px 0;
+}
+
+/* Mobile First: 320px */
+
+.wrapper {
+    width: 100%;
+    padding: 15px;
+}
+
+.player {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    background-color: white;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.player h3 {
+    color: #1565c0;
+    margin-top: 5px;
+}
+
+.role {
+    color: #555555;
+    font-weight: bold;
+}
+
+.join-section {
+    background-color: #e3f2fd;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #1565c0;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+/* Clearfix */
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Animista Entrance Animation */
+
+.text-focus-in {
+    animation: text-focus-in 1s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+}
+
+@keyframes text-focus-in {
+    0% {
+        filter: blur(12px);
+        opacity: 0;
+    }
+
+    100% {
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+/* Animista Attention Animation */
+
+.heartbeat {
+    animation: heartbeat 1.5s ease-in-out infinite both;
+}
+
+@keyframes heartbeat {
+    from {
+        transform: scale(1);
+        transform-origin: center center;
+        animation-timing-function: ease-out;
+    }
+
+    10% {
+        transform: scale(0.91);
+        animation-timing-function: ease-in;
+    }
+
+    17% {
+        transform: scale(0.98);
+        animation-timing-function: ease-out;
+    }
+
+    33% {
+        transform: scale(0.87);
+        animation-timing-function: ease-in;
+    }
+
+    45% {
+        transform: scale(1);
+        animation-timing-function: ease-out;
+    }
+}
+
+/* Tablet: 768px */
+
+@media screen and (min-width: 768px) {
+
+    .wrapper {
+        width: 100%;
+    }
+
+    .player {
+        width: 50%;
+        float: left;
+    }
+}
+
+/* Laptop: 1024px */
+
+@media screen and (min-width: 1024px) {
+
+    .player {
+        width: 33.33%;
+        float: left;
+    }
+}
+
+/* Desktop: 1200px */
+
+@media screen and (min-width: 1200px) {
+
+    .wrapper {
+        max-width: 1140px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

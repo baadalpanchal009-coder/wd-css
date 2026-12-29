@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Cricket Club</title>
+
+    <link rel="stylesheet" href="cricket_club.css">
+</head>
+
+<body>
+
+    <header class="wrapper">
+        <h1 class="text-focus-in">Royal Cricket Club</h1>
+        <p>Play Together, Win Together!</p>
+    </header>
+
+    <main class="wrapper">
+
+        <h2>Our Star Players</h2>
+
+        <div class="players-container clearfix">
+
+            <div class="player">
+                <h3>Virat Sharma</h3>
+                <p class="role">Role: Batter</p>
+                <p>Runs This Season: 640</p>
+            </div>
+
+            <div class="player">
+                <h3>Rohit Patel</h3>
+                <p class="role">Role: Opening Batter</p>
+                <p>Runs This Season: 580</p>
+            </div>
+
+            <div class="player">
+                <h3>Hardik Mehta</h3>
+                <p class="role">Role: All-Rounder</p>
+                <p>Runs This Season: 420</p>
+            </div>
+
+            <div class="player">
+                <h3>Jasprit Shah</h3>
+                <p class="role">Role: Bowler</p>
+                <p>Runs This Season: 180</p>
+            </div>
+
+            <div class="player">
+                <h3>KL Desai</h3>
+                <p class="role">Role: Wicket Keeper</p>
+                <p>Runs This Season: 350</p>
+            </div>
+
+            <div class="player">
+                <h3>Ravindra Joshi</h3>
+                <p class="role">Role: All-Rounder</p>
+                <p>Runs This Season: 510</p>
+            </div>
+
+        </div>
+
+        <div class="join-section">
+            <h2>Become a Part of Our Club!</h2>
+            <p>Join our cricket club and improve your game.</p>
+
+            <button class="heartbeat">Join the Club</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Royal Cricket Club. All Rights Reserved.</p>
+    </footer>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+
+    <!-- GSAP Player Animation -->
+    <script>
+        gsap.from(".player", {
+            duration: 1,
+            y: 50,
+            opacity: 0,
+            stagger: 0.2
+        });
+    </script>
+
+</body>
+</html>
