@@ -1,0 +1,127 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Header */
+header {
+    background-color: #1565c0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #263238;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    padding: 10px 20px;
+    background-color: #263238;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #455a64;
+}
+
+/* Listings Section */
+#rooms {
+    padding: 20px;
+}
+
+#rooms h2 {
+    color: #1565c0;
+}
+
+/* Listing Box */
+.listing {
+    border: 1px solid #999999;
+    padding: 10px;
+    margin: 15px 0;
+    background-color: white;
+}
+
+/* Float Room Box */
+.room-box {
+    float: left;
+    width: 100px;
+    height: 80px;
+    background-color: #42a5f5;
+    color: white;
+    text-align: center;
+    line-height: 80px;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+/* Clearfix Technique */
+.listing::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Listing Heading */
+.listing h3 {
+    color: #263238;
+    margin-top: 5px;
+}
+
+/* Paragraph */
+.listing p {
+    color: #444444;
+}
+
+/* Amenity Tags */
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    margin: 6px 4px;
+    background-color: #dcedc8;
+    color: #33691e;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Hide Full Listings */
+.full {
+    display: none;
+}
+
+/* Vacant Rooms */
+.vacant {
+    background-color: #c8e6c9;
+    color: #1b5e20;
+    padding: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
